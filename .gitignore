@@ -1,0 +1,20 @@
+# 运行数据与凭据（不入仓库）
+ai_config.json
+mail_accounts.json
+projects/
+send_snapshots.jsonl
+logs/
+
+# 缓存与临时
+__pycache__/
+*.pyc
+*.png
+*.bak-restore
+
+# 采集（体积大且含登录态，不进仓库）
+_edge_profile/
+_leadgen/
+_collect_results/
+
+# 运行时（便携包单独分发）
+runtime/

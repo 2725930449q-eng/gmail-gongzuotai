@@ -1,0 +1,11 @@
+{
+  "version": "2.1.0",
+  "channel": "stable",
+  "base_stable": "1.0-stable / v1-stable-20261105",
+  "created_at": "2026-11-05 21:48:00",
+  "promoted_at": "2026-11-07 17:18:00",
+  "port": 8766,
+  "data_mode": "independent_copy",
+  "real_sending_enabled": true,
+  "notes": "全 AI 化发送 + 诊断驱动重试 + 相似度全历史比对（40% 可调）+ Gmail 通道直连回退"
+}
